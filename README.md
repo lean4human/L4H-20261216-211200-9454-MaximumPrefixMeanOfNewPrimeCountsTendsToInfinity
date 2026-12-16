@@ -1,3 +1,25 @@
+# Divergence of the maximum prefix average of new prime-factor counts
+
+## Original statement
+
+Does $f(n)\to+\infty$ as $n\to\infty$? Erdős and Selfridge deduce the upper bound $(1+o(1))\log\log n$ for almost all starting integers from a result of Hardy and Ramanujan.
+
+## Source or original work
+
+Paul Erdős and John L. Selfridge, Some problems on the prime factors of consecutive integers, Illinois Journal of Mathematics 11 (1967), no. 3, pp. 428–430. DOI 10.1215/ijm/1256054564. Printed p. 429, the conjecture sentence immediately after the displayed definition of the maximum prefix average.
+
+## Definitions and assumptions
+
+Let $n$ be a positive integer and $k$ a nonnegative integer. Let $v(n,k)$ count the distinct prime divisors of $n+k$ that divide none of the $n+i$ with $0\le i<k$. Equivalently, they are the prime divisors $p$ of $n+k$ with $p>k$.
+
+Define the maximum prefix average.
+
+$$
+f(n)=\max_{k\ge 0}\frac{1}{k+1}\sum_{i=0}^k v(n,i).
+$$
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
