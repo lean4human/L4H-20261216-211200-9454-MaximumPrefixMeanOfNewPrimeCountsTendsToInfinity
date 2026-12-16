@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-211200-9454-MaximumPrefixMeanOfNewPrimeCountsTendsToInfinity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "37bdb8318c07820193cedad688048900df89b001a59b0f4b7bee52fc8231ea3b",
+      "source": {
+        "revision": "73b652c096d6e5980829e1525493c18f3b3425d6",
+        "path": "README.md",
+        "sha256": "f97c33d9822ef31e137914a04f94fd9dc41d0da242327bccfac4eafa1be92dc1",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 429, the conjecture sentence immediately after the displayed definition of the maximum prefix average.",
+        "prior_credit": "Erdős and Selfridge posed divergence and deduced an almost-all upper bound from a result of Hardy and Ramanujan."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $f(n)\\to+\\infty$ as $n\\to\\infty$? Erdős and Selfridge deduce the upper bound $(1+o(1))\\log\\log n$ for almost all starting integers from a result of Hardy and Ramanujan.",
+          "title": "Divergence of the maximum prefix average of new prime-factor counts",
+          "value": "The average includes each position of the prefix, beginning with the starting integer. Divergence requires an eventual bound at every sufficiently large starting integer."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，是否有 $f(n)\\to+\\infty$？Erdős 与 Selfridge 根据 Hardy 与 Ramanujan 的结果推出，对几乎所有起点，$f(n)$ 的上界为 $(1+o(1))\\log\\log n$。",
+          "title": "新出现素因子数的最大前缀平均值趋于无穷",
+          "value": "平均值计入前缀的每个位置，包括起点。发散要求所有充分大的起点最终都能越过任意给定界。"
+        }
+      }
+    }
+  }
 }
